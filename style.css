@@ -1,0 +1,80 @@
+body {
+    font-family: 'Roboto Mono', monospace;
+    background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #eee;
+}
+
+.contenedor-juego {
+    background-color: rgba(30, 30, 30, 0.9);
+    border-radius: 15px;
+    border: 2px solid #00ff99;
+    box-shadow: 0 0 20px rgba(0, 255, 153, 0.3);
+    text-align: center;
+    padding: 30px 40px;
+    max-width: 350px;
+    width: 90%;
+}
+
+h1 {
+    color: #00ff99;
+    text-shadow: 0 0 10px #00ff99;
+}
+
+button {
+    background-color: #00ff99;
+    color: #000;
+    border: none;
+    padding: 10px 25px;
+    margin-top: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+input[type="number"] {
+    background-color: #111;
+    border: 2px solid #00ff99;
+    border-radius: 8px;
+    color: #fff;
+    padding: 8px;
+    font-size: 16px;
+    text-align: center;
+    width: 80%;
+}
+
+#mensaje {
+    color: #00ff99;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Estilo para la segunda línea (intentos restantes) */
+.intentos {
+    display: block;
+    margin-top: 5px;
+    color: #ccc;
+    font-size: 0.9em;
+    text-shadow: none;
+    opacity: 0.9;
+}
+
+/* Animación para cuando cambia el mensaje */
+@keyframes parpadeo {
+    0% { opacity: 0.3; transform: scale(0.95); }
+    50% { opacity: 1; transform: scale(1.05); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+.animar {
+    animation: parpadeo 0.4s ease;
+}
